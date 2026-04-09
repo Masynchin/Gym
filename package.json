@@ -1,0 +1,25 @@
+{
+  "name": "PodHods",
+  "version": "0.1.0",
+  "description": "Application to calculate how much exercises targets muscle groups",
+  "author": "Max Smirnov <masynchin@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Masynchin/PodHods.git"
+  },
+  "homepage": "https://github.com/Masynchin/PodHods",
+  "bugs": {
+    "url": "https://github.com/Masynchin/PodHods/issues"
+  },
+  "scripts": {
+    "build": "spago build",
+    "bundle": "spago bundle --module=Main --outfile=dist/main.js --minify --bundler-args '--watch=forever'",
+    "run": "spago run",
+    "test": "spago test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.4",
+    "purescript": "^0.15.16",
+    "spago": "^1.0.3"
+  }
+}
